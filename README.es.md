@@ -2,7 +2,7 @@
 
 🇬🇧 [English](README.md) · 🇧🇷 [Português](README.pt-BR.md) · 🇪🇸 **Español**
 
-**[Descargar gratis en itch.io](https://kkyqr.itch.io/scitizia-town-64)** (donación opcional)
+**[Descarga gratuita](https://kkyqr.itch.io/scitizia-town-64)** (donación opcional)
 
 **Scitizia Town 64** (Scitizia: cidade 64 bits) es una colección gratuita de **63 edificios y objetos de ciudad low poly**, con el aspecto retro de las consolas de 64 bits: 11 lugares enteros en una manzana (garaje del equipo, cinco concesionarios de marcas inventadas, nave de seminuevos, patio de usados, sede de la federación, museo y pórtico de la carretera), 19 parcelas con edificios, casas, tiendas y naves, 5 piezas de calle y 28 objetos de parque de asistencia y de etapa de rally. Son los modelos de la ciudad del juego Kaltror Rally.
 
