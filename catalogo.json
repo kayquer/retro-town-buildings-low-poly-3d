@@ -25,6 +25,10 @@
   {
    "nome": "Parque de apoio",
    "modelos": 28
+  },
+  {
+   "nome": "Cidade do interior",
+   "modelos": 8
   }
  ],
  "modelos": [
@@ -34,7 +38,7 @@
    "secao": "Locais da cidade",
    "descricao": "Galpão azul-marinho com três portões (o do meio aberto e iluminado), escritório, pilhas de pneus, cones e bandeiras",
    "triangulos": 3642,
-   "kb": 491.3,
+   "kb": 491.1,
    "dimensoes": [
     36,
     10.37,
@@ -60,7 +64,7 @@
    "secao": "Locais da cidade",
    "descricao": "Loja de carros da marca inventada Vortan (telhado em serra), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras",
    "triangulos": 1792,
-   "kb": 261.9,
+   "kb": 261.4,
    "dimensoes": [
     36,
     11.27,
@@ -87,7 +91,7 @@
    "secao": "Locais da cidade",
    "descricao": "Loja de carros da marca inventada Castrel (marquise reta), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras",
    "triangulos": 1724,
-   "kb": 248.8,
+   "kb": 246.8,
    "dimensoes": [
     36,
     11.27,
@@ -113,7 +117,7 @@
    "secao": "Locais da cidade",
    "descricao": "Loja de carros da marca inventada Nimbo (quinas arredondadas), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras",
    "triangulos": 2120,
-   "kb": 298.7,
+   "kb": 298.4,
    "dimensoes": [
     36,
     11.27,
@@ -139,7 +143,7 @@
    "secao": "Locais da cidade",
    "descricao": "Loja de carros da marca inventada Hoshiro (torre de vidro), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras",
    "triangulos": 1796,
-   "kb": 260.2,
+   "kb": 260,
    "dimensoes": [
     36,
     18.27,
@@ -165,7 +169,7 @@
    "secao": "Locais da cidade",
    "descricao": "Loja de carros da marca inventada Ardena (colunata dourada), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras",
    "triangulos": 1864,
-   "kb": 263.6,
+   "kb": 263.2,
    "dimensoes": [
     36,
     11.27,
@@ -191,7 +195,7 @@
    "secao": "Locais da cidade",
    "descricao": "Galpão em arco com cobertura de carros na frente",
    "triangulos": 2146,
-   "kb": 297,
+   "kb": 296.8,
    "dimensoes": [
     36,
     9.87,
@@ -217,7 +221,7 @@
    "secao": "Locais da cidade",
    "descricao": "Pátio cercado com carros em fileiras, etiquetas de preço, contêiner-escritório e varal de bandeirolas",
    "triangulos": 5844,
-   "kb": 777.6,
+   "kb": 777.4,
    "dimensoes": [
     36,
     11.38,
@@ -244,7 +248,7 @@
    "secao": "Locais da cidade",
    "descricao": "Prédio de colunata com frontão, escadaria, mastros e chafariz",
    "triangulos": 1038,
-   "kb": 147.2,
+   "kb": 147.1,
    "dimensoes": [
     36,
     14.522,
@@ -268,7 +272,7 @@
    "secao": "Locais da cidade",
    "descricao": "Rotunda com cúpula de cobre, galeria, troféu gigante e carro clássico no pedestal",
    "triangulos": 1620,
-   "kb": 222.2,
+   "kb": 222,
    "dimensoes": [
     36,
     18.67,
@@ -292,7 +296,7 @@
    "secao": "Locais da cidade",
    "descricao": "Pórtico sobre a estrada com placas, cones e o caminhão da equipe",
    "triangulos": 10902,
-   "kb": 1434.3,
+   "kb": 1433.5,
    "dimensoes": [
     15.88,
     10.8,
@@ -320,7 +324,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Prédio de muitos andares com fachada de janelas, casa de máquinas e recuo no topo",
    "triangulos": 76,
-   "kb": 20.5,
+   "kb": 20.4,
    "dimensoes": [
     20,
     33.162,
@@ -428,7 +432,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Casa térrea com telhado de duas águas, muro baixo, cerca de madeira, árvore e às vezes carro na garagem",
    "triangulos": 232,
-   "kb": 38.4,
+   "kb": 37.1,
    "dimensoes": [
     13,
     6.88,
@@ -449,7 +453,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Casa térrea com telhado de duas águas, muro baixo, cerca de madeira, árvore e às vezes carro na garagem",
    "triangulos": 340,
-   "kb": 55.6,
+   "kb": 54.3,
    "dimensoes": [
     13,
     5.985,
@@ -472,7 +476,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Casa térrea com telhado de duas águas, muro baixo, cerca de madeira, árvore e às vezes carro na garagem",
    "triangulos": 232,
-   "kb": 38.4,
+   "kb": 37.1,
    "dimensoes": [
     13,
     7.211,
@@ -493,7 +497,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Sobrado com sacada, telhado de duas águas, muro e quintal",
    "triangulos": 280,
-   "kb": 46.7,
+   "kb": 45.4,
    "dimensoes": [
     13,
     8.57,
@@ -515,7 +519,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Sobrado com sacada, telhado de duas águas, muro e quintal",
    "triangulos": 424,
-   "kb": 66.5,
+   "kb": 65.1,
    "dimensoes": [
     13,
     8.32,
@@ -538,7 +542,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Sobrado com sacada, telhado de duas águas, muro e quintal",
    "triangulos": 424,
-   "kb": 66.4,
+   "kb": 65.1,
    "dimensoes": [
     13,
     8.728,
@@ -561,7 +565,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Loja com vitrine, faixa colorida, toldo e luz na fachada",
    "triangulos": 216,
-   "kb": 40.3,
+   "kb": 40.2,
    "dimensoes": [
     14,
     7.5,
@@ -585,7 +589,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Loja com vitrine, faixa colorida, toldo e luz na fachada",
    "triangulos": 216,
-   "kb": 40.3,
+   "kb": 40.2,
    "dimensoes": [
     14,
     4.5,
@@ -609,7 +613,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Loja com vitrine, faixa colorida, toldo e luz na fachada",
    "triangulos": 72,
-   "kb": 18.5,
+   "kb": 18.4,
    "dimensoes": [
     14,
     7.5,
@@ -631,7 +635,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Loja com vitrine, faixa colorida, toldo e luz na fachada",
    "triangulos": 72,
-   "kb": 18.5,
+   "kb": 18.4,
    "dimensoes": [
     14,
     4.5,
@@ -697,7 +701,7 @@
    "secao": "Prédios, casas e lojas",
    "descricao": "Lote de estacionamento com vagas pintadas, carros e guarita",
    "triangulos": 504,
-   "kb": 72.9,
+   "kb": 72.7,
    "dimensoes": [
     22,
     2.7,
@@ -760,7 +764,7 @@
    "secao": "Rua",
    "descricao": "Carro simples de rua com cabine de vidro e farol (cor por vértice)",
    "triangulos": 368,
-   "kb": 55.5,
+   "kb": 55.4,
    "dimensoes": [
     1.84,
     1.51,
@@ -782,7 +786,7 @@
    "secao": "Rua",
    "descricao": "Versão mais leve do carro de rua, sem chanfro",
    "triangulos": 144,
-   "kb": 26.6,
+   "kb": 26.5,
    "dimensoes": [
     1.84,
     1.497,
@@ -865,7 +869,7 @@
    "secao": "Parque de apoio",
    "descricao": "Tenda de fundo com as paredes de lona fechadas",
    "triangulos": 1324,
-   "kb": 182.2,
+   "kb": 182.1,
    "dimensoes": [
     6.754,
     3.884,
@@ -909,7 +913,7 @@
    "secao": "Parque de apoio",
    "descricao": "Picape com santo-antônio, faróis de teto, estepe e galões na caçamba",
    "triangulos": 2968,
-   "kb": 396.8,
+   "kb": 395.9,
    "dimensoes": [
     2.12,
     2.12,
@@ -934,7 +938,7 @@
    "secao": "Parque de apoio",
    "descricao": "Caminhão com baú aberto de lado e cavalo mecânico",
    "triangulos": 9460,
-   "kb": 1234.3,
+   "kb": 1233.5,
    "dimensoes": [
     5.81,
     4.54,
@@ -959,7 +963,7 @@
    "secao": "Parque de apoio",
    "descricao": "Motorhome com faixas da equipe",
    "triangulos": 3496,
-   "kb": 463.6,
+   "kb": 462.8,
    "dimensoes": [
     3.36,
     3.692,
@@ -1004,7 +1008,7 @@
    "secao": "Parque de apoio",
    "descricao": "Holofote em tripé com a lâmpada acesa",
    "triangulos": 432,
-   "kb": 60.6,
+   "kb": 60.5,
    "dimensoes": [
     0.981,
     3.42,
@@ -1045,7 +1049,7 @@
    "secao": "Parque de apoio",
    "descricao": "Bancada de oficina com gavetas",
    "triangulos": 932,
-   "kb": 127.6,
+   "kb": 126.4,
    "dimensoes": [
     2.4,
     1.15,
@@ -1066,7 +1070,7 @@
    "secao": "Parque de apoio",
    "descricao": "Painel de parede com ferramentas penduradas",
    "triangulos": 316,
-   "kb": 45.3,
+   "kb": 44.7,
    "dimensoes": [
     2.4,
     1.2,
@@ -1225,7 +1229,7 @@
    "secao": "Parque de apoio",
    "descricao": "Pallet de madeira com caixas de papelão",
    "triangulos": 420,
-   "kb": 58.4,
+   "kb": 57.2,
    "dimensoes": [
     1.2,
     0.56,
@@ -1263,7 +1267,7 @@
    "secao": "Parque de apoio",
    "descricao": "Pilha de quatro pneus",
    "triangulos": 744,
-   "kb": 101.5,
+   "kb": 101.4,
    "dimensoes": [
     0.688,
     0.975,
@@ -1324,7 +1328,7 @@
    "secao": "Parque de apoio",
    "descricao": "Arquibancada de cinco degraus com estrutura de tubos, bancos de madeira, escada lateral e faixa da equipe",
    "triangulos": 1144,
-   "kb": 161.3,
+   "kb": 159.5,
    "dimensoes": [
     11.183,
     3.379,
@@ -1347,7 +1351,7 @@
    "secao": "Parque de apoio",
    "descricao": "A mesma arquibancada com o público sentado (figuras simples de ~100 triângulos fundidas na malha)",
    "triangulos": 5732,
-   "kb": 752.8,
+   "kb": 751,
    "dimensoes": [
     11.183,
     3.673,
@@ -1370,7 +1374,7 @@
    "secao": "Parque de apoio",
    "descricao": "Torre de madeira treliçada com plataforma, guarda-corpo, telhado de quatro águas e escada",
    "triangulos": 1342,
-   "kb": 185.9,
+   "kb": 184.7,
    "dimensoes": [
     3.677,
     10.125,
@@ -1393,7 +1397,7 @@
    "secao": "Parque de apoio",
    "descricao": "Reboque pequeno de equipe com baú, faixas, porta lateral, cambão e roda de apoio",
    "triangulos": 1456,
-   "kb": 197.6,
+   "kb": 197.4,
    "dimensoes": [
     2.1,
     2.7,
@@ -1416,7 +1420,7 @@
    "secao": "Parque de apoio",
    "descricao": "Caminhão-guincho de apoio com lança, cabo e gancho, garfo de reboque, giroflex e caixas de ferramentas",
    "triangulos": 3176,
-   "kb": 422.3,
+   "kb": 421.5,
    "dimensoes": [
     3.04,
     3.471,
@@ -1433,6 +1437,181 @@
    ],
    "arquivo": "modelos/guincho.glb",
    "previa": "previas/guincho.png"
+  },
+  {
+   "id": "posto_de_combustivel",
+   "nome": "Posto de combustível",
+   "secao": "Cidade do interior",
+   "descricao": "Posto sem bandeira: cobertura com luminárias, duas ilhas com quatro bombas, loja de conveniência com vitrine, totem de preços em branco e calibrador",
+   "triangulos": 3352,
+   "kb": 441.7,
+   "dimensoes": [
+    20,
+    7.55,
+    16
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "chapa",
+    "luz",
+    "metal",
+    "vidro"
+   ],
+   "arquivo": "modelos/posto_de_combustivel.glb",
+   "previa": "previas/posto_de_combustivel.png"
+  },
+  {
+   "id": "coreto",
+   "nome": "Coreto",
+   "secao": "Cidade do interior",
+   "descricao": "Coreto octogonal de praça sobre base de alvenaria, oito colunas, guarda-corpo de balaústres, escada, telhado de oito águas com lanternim e luminária",
+   "triangulos": 2140,
+   "kb": 291,
+   "dimensoes": [
+    8.777,
+    8.311,
+    9.494
+   ],
+   "base_y": 0,
+   "materiais": [
+    "xadrez",
+    "liso",
+    "madeira",
+    "chapa",
+    "metal",
+    "luz",
+    "pedra"
+   ],
+   "arquivo": "modelos/coreto.glb",
+   "previa": "previas/coreto.png"
+  },
+  {
+   "id": "igreja_matriz",
+   "nome": "Igreja matriz",
+   "secao": "Cidade do interior",
+   "descricao": "Igreja caiada de duas torres com cunhais ocre, sineiras, coruchéus e cruzes, frontão, porta em arco, óculo, janelas altas e escadaria",
+   "triangulos": 2930,
+   "kb": 392.3,
+   "dimensoes": [
+    18,
+    20.65,
+    22.375
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "chapa",
+    "madeira",
+    "vidro",
+    "metal",
+    "pedra"
+   ],
+   "arquivo": "modelos/igreja_matriz.glb",
+   "previa": "previas/igreja_matriz.png"
+  },
+  {
+   "id": "chafariz_de_praca",
+   "nome": "Chafariz de praça",
+   "secao": "Cidade do interior",
+   "descricao": "Chafariz redondo de duas taças sobre pedestal, com a água caindo das bordas para o tanque",
+   "triangulos": 1024,
+   "kb": 140.2,
+   "dimensoes": [
+    6.9,
+    4.8,
+    6.9
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "lona",
+    "pedra"
+   ],
+   "arquivo": "modelos/chafariz_de_praca.glb",
+   "previa": "previas/chafariz_de_praca.png"
+  },
+  {
+   "id": "lombada",
+   "nome": "Lombada",
+   "secao": "Cidade do interior",
+   "descricao": "10 m de pista de 8 m com a lombada de 3,7 m pintada em faixas amarelas e pretas e uma placa de advertência em losango para cada sentido",
+   "triangulos": 764,
+   "kb": 102,
+   "dimensoes": [
+    10.36,
+    2.88,
+    10
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "metal"
+   ],
+   "arquivo": "modelos/lombada.glb",
+   "previa": "previas/lombada.png"
+  },
+  {
+   "id": "caixa_dagua_em_taca",
+   "nome": "Caixa-d'água em taça",
+   "secao": "Cidade do interior",
+   "descricao": "Reservatório elevado de concreto de 24 m: fuste com escada de marinheiro e tubulação, taça com faixa azul, tampa com respiro e guarda-corpo",
+   "triangulos": 1092,
+   "kb": 144.3,
+   "dimensoes": [
+    8.6,
+    24.1,
+    8.6
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "metal"
+   ],
+   "arquivo": "modelos/caixa_dagua_em_taca.glb",
+   "previa": "previas/caixa_dagua_em_taca.png"
+  },
+  {
+   "id": "torre_de_telefonia",
+   "nome": "Torre de telefonia",
+   "secao": "Cidade do interior",
+   "descricao": "Torre treliçada de três pernas de 32 m em faixas vermelhas e brancas, três setores de antenas, duas parabólicas, para-raios, luz de balizamento, abrigo de equipamentos e alambrado",
+   "triangulos": 2432,
+   "kb": 320.8,
+   "dimensoes": [
+    7,
+    32.2,
+    7
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "metal",
+    "xadrez",
+    "luz"
+   ],
+   "arquivo": "modelos/torre_de_telefonia.glb",
+   "previa": "previas/torre_de_telefonia.png"
+  },
+  {
+   "id": "rotatoria",
+   "nome": "Rotatória com canteiro",
+   "secao": "Cidade do interior",
+   "descricao": "Ilha de rotatória de 12 m com meio-fio pintado, grama, anel de flores, arbustos, palmeira e placa de sentido obrigatório",
+   "triangulos": 1104,
+   "kb": 145.8,
+   "dimensoes": [
+    12.45,
+    8.222,
+    12.45
+   ],
+   "base_y": 0,
+   "materiais": [
+    "liso",
+    "metal"
+   ],
+   "arquivo": "modelos/rotatoria.glb",
+   "previa": "previas/rotatoria.png"
   }
  ]
 }
