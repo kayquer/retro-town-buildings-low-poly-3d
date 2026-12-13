@@ -1,28 +1,28 @@
 cff-version: 1.2.0
 message: "Se usar estes modelos, cite o repositório assim (opcional: os modelos estão em domínio público)."
-title: "Scitizia: cidade 64 bits - 71 prédios, lojas e peças de rua low poly em glTF/GLB"
+title: "Retro Town Buildings Low Poly 3D: 71 low poly town buildings, shops and street props in glTF/GLB"
 type: dataset
 authors:
   - given-names: Kayque
     family-names: Rotondo
     alias: kayquer
-repository-code: "https://github.com/kayquer/scitizia-cidade-64"
-url: "https://github.com/kayquer/scitizia-cidade-64"
+repository-code: "https://github.com/kayquer/retro-town-buildings-low-poly-3d"
+url: "https://github.com/kayquer/retro-town-buildings-low-poly-3d"
 license: CC0-1.0
-abstract: "Coleção de 71 modelos de cidade em baixo polígono com visual retrô de console de 64 bits (locais inteiros, prédios, casas, lojas, galpões, peças de rua, peças de cidade do interior e o parque de apoio de uma equipe de rali), em glTF 2.0 binário (.glb), com cor por vértice, texturas PNG de 64 px, prévias e catálogo JSON."
+abstract: "71 low poly 3D town models with a retro 64-bit look (full city blocks, buildings, houses, shops, warehouses, street props, country town pieces and a rally service park), in binary glTF 2.0 (.glb) with vertex colors, 64 px PNG textures, previews and a JSON catalog. Public domain (CC0)."
 keywords:
   - low poly
-  - city
   - town
+  - city
   - buildings
   - houses
+  - shops
   - car dealership
   - service park
   - rally
-  - racing
   - 3d models
   - gltf
   - glb
   - game assets
   - retro
-  - 64-bit
+  - cc0

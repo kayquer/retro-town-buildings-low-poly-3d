@@ -1,0 +1,94 @@
+# Retro Town Buildings Low Poly 3D
+
+> 71 free low poly 3D models of town buildings, houses, shops, street props, a country town and a rally service park, in glTF/GLB with a retro 64-bit look, public domain (CC0 1.0), by Kayque Rotondo. Meters, Y up, front +Z, vertex colors.
+
+- Download page: https://kkyqr.itch.io/retro-town-buildings-low-poly-3d
+- Source: https://github.com/kayquer/retro-town-buildings-low-poly-3d
+- Catalog (JSON): catalog.json
+- License: CC0 1.0 (public domain)
+
+## Town blocks
+
+- [Team garage](models/rally_team_garage.glb): Navy blue warehouse with three doors (the middle one open and lit), office, tire stacks, cones and flags
+- [Vortan dealership](models/car_dealership_vortan.glb): Car showroom of the made-up brand Vortan (sawtooth roof), display window, totem with the logo, cars on display in the yard and flags
+- [Castrel dealership](models/car_dealership_castrel.glb): Car showroom of the made-up brand Castrel (flat canopy), display window, totem with the logo, cars on display in the yard and flags
+- [Nimbo dealership](models/car_dealership_nimbo.glb): Car showroom of the made-up brand Nimbo (rounded corners), display window, totem with the logo, cars on display in the yard and flags
+- [Hoshiro dealership](models/car_dealership_hoshiro.glb): Car showroom of the made-up brand Hoshiro (glass tower), display window, totem with the logo, cars on display in the yard and flags
+- [Ardena dealership](models/car_dealership_ardena.glb): Car showroom of the made-up brand Ardena (golden colonnade), display window, totem with the logo, cars on display in the yard and flags
+- [Used car warehouse](models/used_car_warehouse.glb): Arched warehouse with a car canopy in front
+- [Used car lot](models/used_car_lot.glb): Fenced lot with cars in rows, price tags, container office and a string of pennants
+- [Federation headquarters](models/motorsport_federation_headquarters.glb): Colonnaded building with a pediment, staircase, flagpoles and fountain
+- [Rally museum](models/rally_museum.glb): Rotunda with a copper dome, gallery, giant trophy and a classic car on a pedestal
+- [Road gantry](models/road_gantry.glb): Gantry over the road with signs, cones and the team truck
+
+## Buildings, houses and shops
+
+- [Downtown high-rise](models/downtown_highrise_building.glb): Many-storey building with a window facade, machine room and a setback at the top
+- [Downtown building](models/downtown_office_building.glb): Low-rise office building with a colorful awning on the ground floor
+- [Seafront building](models/seafront_apartment_building.glb): Residential building set back from the sidewalk
+- [Low neighborhood building](models/low_rise_building.glb): Building of two to four storeys
+- [Low building with awning](models/low_rise_building_with_awning.glb): Small building with an awning and a water tank on the roof
+- [House with yard 1](models/house_with_yard_1.glb): Single-storey house with a gable roof, low wall, wooden fence, tree and sometimes a car in the garage
+- [House with yard 2](models/house_with_yard_2.glb): Single-storey house with a gable roof, low wall, wooden fence, tree and sometimes a car in the garage
+- [House with yard 3](models/house_with_yard_3.glb): Single-storey house with a gable roof, low wall, wooden fence, tree and sometimes a car in the garage
+- [Two-storey house 1](models/two_storey_house_1.glb): Two-storey house with a balcony, gable roof, wall and yard
+- [Two-storey house 2](models/two_storey_house_2.glb): Two-storey house with a balcony, gable roof, wall and yard
+- [Two-storey house 3](models/two_storey_house_3.glb): Two-storey house with a balcony, gable roof, wall and yard
+- [Street shop 1](models/street_shop_1.glb): Shop with a display window, colored stripe, awning and a light on the facade
+- [Street shop 2](models/street_shop_2.glb): Shop with a display window, colored stripe, awning and a light on the facade
+- [Street shop 3](models/street_shop_3.glb): Shop with a display window, colored stripe, awning and a light on the facade
+- [Street shop 4](models/street_shop_4.glb): Shop with a display window, colored stripe, awning and a light on the facade
+- [Industrial warehouse 1](models/industrial_warehouse_1.glb): Sheet-metal warehouse with doors, fenced yard and container
+- [Industrial warehouse 2](models/industrial_warehouse_2.glb): Sheet-metal warehouse with doors, fenced yard and container
+- [Parking lot](models/parking_lot.glb): Parking lot with painted spaces, cars and a booth
+- [Empty lot](models/empty_lot.glb): Lot with weeds, a fence and a sign without text
+
+## Street
+
+- [Street light](models/street_light.glb): Pole with an arm and a lit lamp
+- [Street car](models/parked_car.glb): Simple street car with a glass cabin and a headlight (vertex color)
+- [Light street car](models/parked_car_light.glb): Lighter version of the street car, without bevels
+- [Palm tree](models/street_palm_tree.glb): Palm tree with a curved trunk in two segments
+- [Flag pole](models/flag_pole.glb): Chrome pole with a two-color flag
+
+## Service park
+
+- [Service tent](models/service_tent.glb): Tent with a tube frame, gable canvas roof, valance and a string of lights
+- [Closed tent](models/closed_service_tent.glb): Back tent with the canvas walls closed
+- [Gazebo](models/folding_gazebo.glb): Folding canvas gazebo in two colors
+- [Support pickup](models/support_pickup_truck.glb): Pickup with a roll bar, roof lights, spare tire and jerry cans in the bed
+- [Service truck](models/rally_service_truck.glb): Truck with a box open on the side and a tractor unit
+- [Team motorhome](models/team_motorhome.glb): Motorhome with team stripes
+- [Container](models/shipping_container.glb): 6 m cargo container
+- [Floodlight tower](models/floodlight_tower.glb): Floodlight on a tripod with the lamp lit
+- [Generator](models/portable_generator.glb): Portable generator on wheels
+- [Workbench](models/workbench.glb): Workshop bench with drawers
+- [Tool board](models/tool_wall_board.glb): Wall board with hanging tools
+- [Tool cart](models/tool_cart.glb): Tall tool cart with drawers
+- [Floor jack](models/floor_jack.glb): Hydraulic workshop jack
+- [Fire extinguisher](models/fire_extinguisher.glb): Fire extinguisher
+- [Folding chair](models/folding_chair.glb): Folding canvas chair
+- [Folding table](models/folding_table.glb): Light support table
+- [Oil drum](models/oil_drum.glb): 200-liter metal drum
+- [Fuel jerry can](models/fuel_jerry_can.glb): Fuel jerry can
+- [Pallet with boxes](models/pallet_with_boxes.glb): Wooden pallet with cardboard boxes
+- [Sandbag](models/sandbag.glb): Ballast sandbag
+- [Tire stack](models/tire_stack.glb): Stack of four tires
+- [Cone](models/traffic_cone.glb): Traffic cone
+- [Barrier fence](models/barrier_fence.glb): Section of barrier fence with a yellow stripe
+- [Grandstand](models/grandstand.glb): Five-step grandstand with a tube frame, wooden benches, side stairs and a team banner
+- [Grandstand with spectators](models/grandstand_with_spectators.glb): The same grandstand with seated spectators (simple figures of ~100 triangles merged into the mesh)
+- [Observation tower](models/observation_tower.glb): Lattice wooden tower with a platform, guardrail, hip roof and stairs
+- [Support trailer](models/team_support_trailer.glb): Small team trailer with a box body, stripes, side door, tow bar and jockey wheel
+- [Tow truck](models/tow_truck.glb): Support tow truck with a boom, cable and hook, tow fork, beacon light and tool boxes
+
+## Country town
+
+- [Fuel station](models/fuel_station.glb): Unbranded fuel station: canopy with lights, two islands with four pumps, convenience store with a glass front, blank price board and a tire inflator
+- [Bandstand](models/bandstand.glb): Octagonal town square bandstand on a masonry base, eight slender columns, baluster railing, steps, eight-sided roof with a lantern and a hanging lamp
+- [Main church](models/main_church.glb): Whitewashed church with two towers, ochre corners, belfries, spires and crosses, pediment, arched door, round window, tall windows and front steps
+- [Square fountain](models/town_square_fountain.glb): Round two-tier fountain on a pedestal, with the water falling from the rims into the basin
+- [Speed bump](models/speed_bump.glb): 10 m of an 8 m road with a 3.7 m speed bump painted in yellow and black stripes and a diamond warning sign for each direction
+- [Cup-shaped water tower](models/cup_shaped_water_tower.glb): 24 m elevated concrete reservoir: shaft with a ladder and a pipe, cup with a blue band, roof with a vent and a guardrail
+- [Cell tower](models/cell_tower.glb): 32 m three-legged lattice tower in red and white bands, three antenna sectors, two dishes, lightning rod, aviation light, equipment cabinet and a chain-link fence
+- [Roundabout island](models/roundabout_island.glb): 12 m roundabout island with a painted curb, grass, a ring of flowers, bushes, a palm tree and a keep-right sign

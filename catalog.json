@@ -1,0 +1,1845 @@
+{
+ "title": "Retro Town Buildings Low Poly 3D",
+ "license": "CC0-1.0",
+ "author": "Kayque Rotondo",
+ "units": "meters",
+ "up_axis": "Y",
+ "front": "+Z",
+ "origin": "on the ground (y = 0), at the center of the model or of the lot",
+ "count": 71,
+ "fields": {
+  "bounding_box_m": "width (X), height (Y) and depth (Z) of the model's box, in meters",
+  "base_y": "lowest point of the model (negative when the foundation or the ballast goes below the ground)",
+  "triangles": "triangles in the .glb",
+  "size_kb": "size of the .glb with the textures embedded",
+  "materials": "glTF material names: liso (plain), lona (canvas), metal, madeira (wood), chapa (sheet metal), pneu (tire), xadrez (checker), vidro (glass), tecido (fabric), janelas (windows), pedra (stone), palha (thatch), placa (sign, unlit) and luz (light, unlit); the color comes from the vertex colors"
+ },
+ "sections": [
+  {
+   "name": "Town blocks",
+   "name_pt": "Locais da cidade",
+   "models": 11,
+   "mosaic": "docs/town-blocks.jpg"
+  },
+  {
+   "name": "Buildings, houses and shops",
+   "name_pt": "Prédios, casas e lojas",
+   "models": 19,
+   "mosaic": "docs/buildings-houses-and-shops.jpg"
+  },
+  {
+   "name": "Street",
+   "name_pt": "Rua",
+   "models": 5,
+   "mosaic": "docs/street.jpg"
+  },
+  {
+   "name": "Service park",
+   "name_pt": "Parque de apoio",
+   "models": 28,
+   "mosaic": "docs/service-park.jpg"
+  },
+  {
+   "name": "Country town",
+   "name_pt": "Cidade do interior",
+   "models": 8,
+   "mosaic": "docs/country-town.jpg"
+  }
+ ],
+ "models": [
+  {
+   "id": "rally_team_garage",
+   "name": "Team garage",
+   "section": "Town blocks",
+   "description": "Navy blue warehouse with three doors (the middle one open and lit), office, tire stacks, cones and flags",
+   "file": "models/rally_team_garage.glb",
+   "preview": "previews/rally_team_garage.png",
+   "triangles": 3642,
+   "size_kb": 491.1,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 10.37,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "chapa",
+    "metal",
+    "vidro",
+    "pneu",
+    "lona",
+    "luz",
+    "placa"
+   ],
+   "name_pt": "Garagem da equipe",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Galpão azul-marinho com três portões (o do meio aberto e iluminado), escritório, pilhas de pneus, cones e bandeiras"
+  },
+  {
+   "id": "car_dealership_vortan",
+   "name": "Vortan dealership",
+   "section": "Town blocks",
+   "description": "Car showroom of the made-up brand Vortan (sawtooth roof), display window, totem with the logo, cars on display in the yard and flags",
+   "file": "models/car_dealership_vortan.glb",
+   "preview": "previews/car_dealership_vortan.png",
+   "triangles": 1792,
+   "size_kb": 261.4,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 11.27,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "chapa",
+    "luz",
+    "lona",
+    "luz",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Concessionária Vortan",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Loja de carros da marca inventada Vortan (telhado em serra), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras"
+  },
+  {
+   "id": "car_dealership_castrel",
+   "name": "Castrel dealership",
+   "section": "Town blocks",
+   "description": "Car showroom of the made-up brand Castrel (flat canopy), display window, totem with the logo, cars on display in the yard and flags",
+   "file": "models/car_dealership_castrel.glb",
+   "preview": "previews/car_dealership_castrel.png",
+   "triangles": 1724,
+   "size_kb": 246.8,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 11.27,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "luz",
+    "lona",
+    "luz",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Concessionária Castrel",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Loja de carros da marca inventada Castrel (marquise reta), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras"
+  },
+  {
+   "id": "car_dealership_nimbo",
+   "name": "Nimbo dealership",
+   "section": "Town blocks",
+   "description": "Car showroom of the made-up brand Nimbo (rounded corners), display window, totem with the logo, cars on display in the yard and flags",
+   "file": "models/car_dealership_nimbo.glb",
+   "preview": "previews/car_dealership_nimbo.png",
+   "triangles": 2120,
+   "size_kb": 298.4,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 11.27,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "luz",
+    "lona",
+    "luz",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Concessionária Nimbo",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Loja de carros da marca inventada Nimbo (quinas arredondadas), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras"
+  },
+  {
+   "id": "car_dealership_hoshiro",
+   "name": "Hoshiro dealership",
+   "section": "Town blocks",
+   "description": "Car showroom of the made-up brand Hoshiro (glass tower), display window, totem with the logo, cars on display in the yard and flags",
+   "file": "models/car_dealership_hoshiro.glb",
+   "preview": "previews/car_dealership_hoshiro.png",
+   "triangles": 1796,
+   "size_kb": 260,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 18.27,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "luz",
+    "lona",
+    "luz",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Concessionária Hoshiro",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Loja de carros da marca inventada Hoshiro (torre de vidro), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras"
+  },
+  {
+   "id": "car_dealership_ardena",
+   "name": "Ardena dealership",
+   "section": "Town blocks",
+   "description": "Car showroom of the made-up brand Ardena (golden colonnade), display window, totem with the logo, cars on display in the yard and flags",
+   "file": "models/car_dealership_ardena.glb",
+   "preview": "previews/car_dealership_ardena.png",
+   "triangles": 1864,
+   "size_kb": 263.3,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 11.27,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "luz",
+    "lona",
+    "luz",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Concessionária Ardena",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Loja de carros da marca inventada Ardena (colunata dourada), vitrine, totem com o logotipo, carros expostos no pátio e bandeiras"
+  },
+  {
+   "id": "used_car_warehouse",
+   "name": "Used car warehouse",
+   "section": "Town blocks",
+   "description": "Arched warehouse with a car canopy in front",
+   "file": "models/used_car_warehouse.glb",
+   "preview": "previews/used_car_warehouse.png",
+   "triangles": 2146,
+   "size_kb": 296.8,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 9.87,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "chapa",
+    "metal",
+    "vidro",
+    "luz",
+    "lona",
+    "luz",
+    "placa"
+   ],
+   "name_pt": "Galpão de seminovos",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Galpão em arco com cobertura de carros na frente"
+  },
+  {
+   "id": "used_car_lot",
+   "name": "Used car lot",
+   "section": "Town blocks",
+   "description": "Fenced lot with cars in rows, price tags, container office and a string of pennants",
+   "file": "models/used_car_lot.glb",
+   "preview": "previews/used_car_lot.png",
+   "triangles": 5844,
+   "size_kb": 777.4,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 11.38,
+    "depth": 36
+   },
+   "base_y": -0.01,
+   "materials": [
+    "liso",
+    "metal",
+    "lona",
+    "chapa",
+    "vidro",
+    "luz",
+    "luz",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Pátio de usados",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Pátio cercado com carros em fileiras, etiquetas de preço, contêiner-escritório e varal de bandeirolas"
+  },
+  {
+   "id": "motorsport_federation_headquarters",
+   "name": "Federation headquarters",
+   "section": "Town blocks",
+   "description": "Colonnaded building with a pediment, staircase, flagpoles and fountain",
+   "file": "models/motorsport_federation_headquarters.glb",
+   "preview": "previews/motorsport_federation_headquarters.png",
+   "triangles": 1038,
+   "size_kb": 147.2,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 14.522,
+    "depth": 36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "lona",
+    "base",
+    "placa"
+   ],
+   "name_pt": "Sede da federação",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Prédio de colunata com frontão, escadaria, mastros e chafariz"
+  },
+  {
+   "id": "rally_museum",
+   "name": "Rally museum",
+   "section": "Town blocks",
+   "description": "Rotunda with a copper dome, gallery, giant trophy and a classic car on a pedestal",
+   "file": "models/rally_museum.glb",
+   "preview": "previews/rally_museum.png",
+   "triangles": 1620,
+   "size_kb": 222,
+   "bounding_box_m": {
+    "width": 36,
+    "height": 18.67,
+    "depth": 36
+   },
+   "base_y": 0.2,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "luz",
+    "luz",
+    "placa"
+   ],
+   "name_pt": "Museu do rali",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Rotunda com cúpula de cobre, galeria, troféu gigante e carro clássico no pedestal"
+  },
+  {
+   "id": "road_gantry",
+   "name": "Road gantry",
+   "section": "Town blocks",
+   "description": "Gantry over the road with signs, cones and the team truck",
+   "file": "models/road_gantry.glb",
+   "preview": "previews/road_gantry.png",
+   "triangles": 10902,
+   "size_kb": 1433.4,
+   "bounding_box_m": {
+    "width": 15.88,
+    "height": 10.8,
+    "depth": 31.1
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso",
+    "pneu",
+    "xadrez",
+    "chapa",
+    "vidro",
+    "luz",
+    "placa",
+    "placa",
+    "placa"
+   ],
+   "name_pt": "Pórtico da estrada",
+   "section_pt": "Locais da cidade",
+   "description_pt": "Pórtico sobre a estrada com placas, cones e o caminhão da equipe"
+  },
+  {
+   "id": "downtown_highrise_building",
+   "name": "Downtown high-rise",
+   "section": "Buildings, houses and shops",
+   "description": "Many-storey building with a window facade, machine room and a setback at the top",
+   "file": "models/downtown_highrise_building.glb",
+   "preview": "previews/downtown_highrise_building.png",
+   "triangles": 76,
+   "size_kb": 20.5,
+   "bounding_box_m": {
+    "width": 20,
+    "height": 33.162,
+    "depth": 26.865
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "lona",
+    "metal",
+    "janelas"
+   ],
+   "name_pt": "Prédio alto do centro",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Prédio de muitos andares com fachada de janelas, casa de máquinas e recuo no topo"
+  },
+  {
+   "id": "downtown_office_building",
+   "name": "Downtown building",
+   "section": "Buildings, houses and shops",
+   "description": "Low-rise office building with a colorful awning on the ground floor",
+   "file": "models/downtown_office_building.glb",
+   "preview": "previews/downtown_office_building.png",
+   "triangles": 88,
+   "size_kb": 22,
+   "bounding_box_m": {
+    "width": 18,
+    "height": 12.5,
+    "depth": 23.112
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "lona",
+    "metal",
+    "janelas"
+   ],
+   "name_pt": "Prédio do centro",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Prédio de escritórios de poucos andares com toldo colorido no térreo"
+  },
+  {
+   "id": "seafront_apartment_building",
+   "name": "Seafront building",
+   "section": "Buildings, houses and shops",
+   "description": "Residential building set back from the sidewalk",
+   "file": "models/seafront_apartment_building.glb",
+   "preview": "previews/seafront_apartment_building.png",
+   "triangles": 96,
+   "size_kb": 19.6,
+   "bounding_box_m": {
+    "width": 20,
+    "height": 34.387,
+    "depth": 26
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "metal",
+    "janelas"
+   ],
+   "name_pt": "Prédio da orla",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Prédio residencial recuado da calçada"
+  },
+  {
+   "id": "low_rise_building",
+   "name": "Low neighborhood building",
+   "section": "Buildings, houses and shops",
+   "description": "Building of two to four storeys",
+   "file": "models/low_rise_building.glb",
+   "preview": "previews/low_rise_building.png",
+   "triangles": 88,
+   "size_kb": 21.9,
+   "bounding_box_m": {
+    "width": 16,
+    "height": 12.5,
+    "depth": 20.124
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "lona",
+    "metal",
+    "janelas"
+   ],
+   "name_pt": "Prédio baixo do bairro",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Prédio de dois a quatro andares"
+  },
+  {
+   "id": "low_rise_building_with_awning",
+   "name": "Low building with awning",
+   "section": "Buildings, houses and shops",
+   "description": "Small building with an awning and a water tank on the roof",
+   "file": "models/low_rise_building_with_awning.glb",
+   "preview": "previews/low_rise_building_with_awning.png",
+   "triangles": 76,
+   "size_kb": 17,
+   "bounding_box_m": {
+    "width": 15,
+    "height": 12.5,
+    "depth": 18
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "metal",
+    "janelas"
+   ],
+   "name_pt": "Prédio baixo com toldo",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Prédio pequeno com toldo e caixa-d'água no telhado"
+  },
+  {
+   "id": "house_with_yard_1",
+   "name": "House with yard 1",
+   "section": "Buildings, houses and shops",
+   "description": "Single-storey house with a gable roof, low wall, wooden fence, tree and sometimes a car in the garage",
+   "file": "models/house_with_yard_1.glb",
+   "preview": "previews/house_with_yard_1.png",
+   "triangles": 232,
+   "size_kb": 37.2,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 6.88,
+    "depth": 24
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "madeira",
+    "vidro"
+   ],
+   "name_pt": "Casa com quintal 1",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Casa térrea com telhado de duas águas, muro baixo, cerca de madeira, árvore e às vezes carro na garagem"
+  },
+  {
+   "id": "house_with_yard_2",
+   "name": "House with yard 2",
+   "section": "Buildings, houses and shops",
+   "description": "Single-storey house with a gable roof, low wall, wooden fence, tree and sometimes a car in the garage",
+   "file": "models/house_with_yard_2.glb",
+   "preview": "previews/house_with_yard_2.png",
+   "triangles": 340,
+   "size_kb": 54.4,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 5.985,
+    "depth": 24
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "madeira",
+    "vidro",
+    "metal",
+    "luz"
+   ],
+   "name_pt": "Casa com quintal 2",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Casa térrea com telhado de duas águas, muro baixo, cerca de madeira, árvore e às vezes carro na garagem"
+  },
+  {
+   "id": "house_with_yard_3",
+   "name": "House with yard 3",
+   "section": "Buildings, houses and shops",
+   "description": "Single-storey house with a gable roof, low wall, wooden fence, tree and sometimes a car in the garage",
+   "file": "models/house_with_yard_3.glb",
+   "preview": "previews/house_with_yard_3.png",
+   "triangles": 232,
+   "size_kb": 37.2,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 7.211,
+    "depth": 24
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "madeira",
+    "vidro"
+   ],
+   "name_pt": "Casa com quintal 3",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Casa térrea com telhado de duas águas, muro baixo, cerca de madeira, árvore e às vezes carro na garagem"
+  },
+  {
+   "id": "two_storey_house_1",
+   "name": "Two-storey house 1",
+   "section": "Buildings, houses and shops",
+   "description": "Two-storey house with a balcony, gable roof, wall and yard",
+   "file": "models/two_storey_house_1.glb",
+   "preview": "previews/two_storey_house_1.png",
+   "triangles": 280,
+   "size_kb": 45.4,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 8.57,
+    "depth": 24
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "madeira",
+    "vidro",
+    "metal"
+   ],
+   "name_pt": "Sobrado 1",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Sobrado com sacada, telhado de duas águas, muro e quintal"
+  },
+  {
+   "id": "two_storey_house_2",
+   "name": "Two-storey house 2",
+   "section": "Buildings, houses and shops",
+   "description": "Two-storey house with a balcony, gable roof, wall and yard",
+   "file": "models/two_storey_house_2.glb",
+   "preview": "previews/two_storey_house_2.png",
+   "triangles": 424,
+   "size_kb": 65.2,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 8.32,
+    "depth": 24
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "madeira",
+    "vidro",
+    "metal",
+    "luz"
+   ],
+   "name_pt": "Sobrado 2",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Sobrado com sacada, telhado de duas águas, muro e quintal"
+  },
+  {
+   "id": "two_storey_house_3",
+   "name": "Two-storey house 3",
+   "section": "Buildings, houses and shops",
+   "description": "Two-storey house with a balcony, gable roof, wall and yard",
+   "file": "models/two_storey_house_3.glb",
+   "preview": "previews/two_storey_house_3.png",
+   "triangles": 424,
+   "size_kb": 65.2,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 8.728,
+    "depth": 24
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "madeira",
+    "vidro",
+    "metal",
+    "luz"
+   ],
+   "name_pt": "Sobrado 3",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Sobrado com sacada, telhado de duas águas, muro e quintal"
+  },
+  {
+   "id": "street_shop_1",
+   "name": "Street shop 1",
+   "section": "Buildings, houses and shops",
+   "description": "Shop with a display window, colored stripe, awning and a light on the facade",
+   "file": "models/street_shop_1.glb",
+   "preview": "previews/street_shop_1.png",
+   "triangles": 216,
+   "size_kb": 40.3,
+   "bounding_box_m": {
+    "width": 14,
+    "height": 7.5,
+    "depth": 18
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "vidro",
+    "lona",
+    "metal",
+    "luz",
+    "luz"
+   ],
+   "name_pt": "Loja de rua 1",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Loja com vitrine, faixa colorida, toldo e luz na fachada"
+  },
+  {
+   "id": "street_shop_2",
+   "name": "Street shop 2",
+   "section": "Buildings, houses and shops",
+   "description": "Shop with a display window, colored stripe, awning and a light on the facade",
+   "file": "models/street_shop_2.glb",
+   "preview": "previews/street_shop_2.png",
+   "triangles": 216,
+   "size_kb": 40.3,
+   "bounding_box_m": {
+    "width": 14,
+    "height": 4.5,
+    "depth": 18
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "vidro",
+    "lona",
+    "metal",
+    "luz",
+    "luz"
+   ],
+   "name_pt": "Loja de rua 2",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Loja com vitrine, faixa colorida, toldo e luz na fachada"
+  },
+  {
+   "id": "street_shop_3",
+   "name": "Street shop 3",
+   "section": "Buildings, houses and shops",
+   "description": "Shop with a display window, colored stripe, awning and a light on the facade",
+   "file": "models/street_shop_3.glb",
+   "preview": "previews/street_shop_3.png",
+   "triangles": 72,
+   "size_kb": 18.4,
+   "bounding_box_m": {
+    "width": 14,
+    "height": 7.5,
+    "depth": 19.295
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "vidro",
+    "lona",
+    "luz"
+   ],
+   "name_pt": "Loja de rua 3",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Loja com vitrine, faixa colorida, toldo e luz na fachada"
+  },
+  {
+   "id": "street_shop_4",
+   "name": "Street shop 4",
+   "section": "Buildings, houses and shops",
+   "description": "Shop with a display window, colored stripe, awning and a light on the facade",
+   "file": "models/street_shop_4.glb",
+   "preview": "previews/street_shop_4.png",
+   "triangles": 72,
+   "size_kb": 18.4,
+   "bounding_box_m": {
+    "width": 14,
+    "height": 4.5,
+    "depth": 19.295
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "vidro",
+    "lona",
+    "luz"
+   ],
+   "name_pt": "Loja de rua 4",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Loja com vitrine, faixa colorida, toldo e luz na fachada"
+  },
+  {
+   "id": "industrial_warehouse_1",
+   "name": "Industrial warehouse 1",
+   "section": "Buildings, houses and shops",
+   "description": "Sheet-metal warehouse with doors, fenced yard and container",
+   "file": "models/industrial_warehouse_1.glb",
+   "preview": "previews/industrial_warehouse_1.png",
+   "triangles": 532,
+   "size_kb": 77.2,
+   "bounding_box_m": {
+    "width": 30,
+    "height": 10.516,
+    "depth": 36
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "chapa",
+    "metal",
+    "lona"
+   ],
+   "name_pt": "Galpão industrial 1",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Galpão de chapa com portões, pátio cercado e contêiner"
+  },
+  {
+   "id": "industrial_warehouse_2",
+   "name": "Industrial warehouse 2",
+   "section": "Buildings, houses and shops",
+   "description": "Sheet-metal warehouse with doors, fenced yard and container",
+   "file": "models/industrial_warehouse_2.glb",
+   "preview": "previews/industrial_warehouse_2.png",
+   "triangles": 532,
+   "size_kb": 77.2,
+   "bounding_box_m": {
+    "width": 30,
+    "height": 11.486,
+    "depth": 36
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "chapa",
+    "metal",
+    "lona"
+   ],
+   "name_pt": "Galpão industrial 2",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Galpão de chapa com portões, pátio cercado e contêiner"
+  },
+  {
+   "id": "parking_lot",
+   "name": "Parking lot",
+   "section": "Buildings, houses and shops",
+   "description": "Parking lot with painted spaces, cars and a booth",
+   "file": "models/parking_lot.glb",
+   "preview": "previews/parking_lot.png",
+   "triangles": 504,
+   "size_kb": 72.7,
+   "bounding_box_m": {
+    "width": 22,
+    "height": 2.7,
+    "depth": 16
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "metal",
+    "vidro",
+    "luz"
+   ],
+   "name_pt": "Estacionamento",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Lote de estacionamento com vagas pintadas, carros e guarita"
+  },
+  {
+   "id": "empty_lot",
+   "name": "Empty lot",
+   "section": "Buildings, houses and shops",
+   "description": "Lot with weeds, a fence and a sign without text",
+   "file": "models/empty_lot.glb",
+   "preview": "previews/empty_lot.png",
+   "triangles": 130,
+   "size_kb": 20.2,
+   "bounding_box_m": {
+    "width": 13,
+    "height": 1.4,
+    "depth": 20
+   },
+   "base_y": -0.3,
+   "materials": [
+    "liso",
+    "metal"
+   ],
+   "name_pt": "Terreno vazio",
+   "section_pt": "Prédios, casas e lojas",
+   "description_pt": "Terreno com mato, cerca e placa sem texto"
+  },
+  {
+   "id": "street_light",
+   "name": "Street light",
+   "section": "Street",
+   "description": "Pole with an arm and a lit lamp",
+   "file": "models/street_light.glb",
+   "preview": "previews/street_light.png",
+   "triangles": 60,
+   "size_kb": 12.6,
+   "bounding_box_m": {
+    "width": 0.4,
+    "height": 6.46,
+    "depth": 2.17
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso",
+    "luz"
+   ],
+   "name_pt": "Poste de rua",
+   "section_pt": "Rua",
+   "description_pt": "Poste com braço e luminária acesa"
+  },
+  {
+   "id": "parked_car",
+   "name": "Street car",
+   "section": "Street",
+   "description": "Simple street car with a glass cabin and a headlight (vertex color)",
+   "file": "models/parked_car.glb",
+   "preview": "previews/parked_car.png",
+   "triangles": 368,
+   "size_kb": 55.3,
+   "bounding_box_m": {
+    "width": 1.84,
+    "height": 1.51,
+    "depth": 4.135
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "vidro",
+    "liso",
+    "luz"
+   ],
+   "name_pt": "Carro de rua",
+   "section_pt": "Rua",
+   "description_pt": "Carro simples de rua com cabine de vidro e farol (cor por vértice)"
+  },
+  {
+   "id": "parked_car_light",
+   "name": "Light street car",
+   "section": "Street",
+   "description": "Lighter version of the street car, without bevels",
+   "file": "models/parked_car_light.glb",
+   "preview": "previews/parked_car_light.png",
+   "triangles": 144,
+   "size_kb": 26.5,
+   "bounding_box_m": {
+    "width": 1.84,
+    "height": 1.497,
+    "depth": 4.135
+   },
+   "base_y": 0.043,
+   "materials": [
+    "metal",
+    "vidro",
+    "liso",
+    "luz"
+   ],
+   "name_pt": "Carro de rua leve",
+   "section_pt": "Rua",
+   "description_pt": "Versão mais leve do carro de rua, sem chanfro"
+  },
+  {
+   "id": "street_palm_tree",
+   "name": "Palm tree",
+   "section": "Street",
+   "description": "Palm tree with a curved trunk in two segments",
+   "file": "models/street_palm_tree.glb",
+   "preview": "previews/street_palm_tree.png",
+   "triangles": 128,
+   "size_kb": 18.1,
+   "bounding_box_m": {
+    "width": 4.942,
+    "height": 9.17,
+    "depth": 4.269
+   },
+   "base_y": -0.047,
+   "materials": [
+    "liso"
+   ],
+   "name_pt": "Palmeira",
+   "section_pt": "Rua",
+   "description_pt": "Palmeira de tronco curvo em dois gomos"
+  },
+  {
+   "id": "flag_pole",
+   "name": "Flag pole",
+   "section": "Street",
+   "description": "Chrome pole with a two-color flag",
+   "file": "models/flag_pole.glb",
+   "preview": "previews/flag_pole.png",
+   "triangles": 48,
+   "size_kb": 12,
+   "bounding_box_m": {
+    "width": 0.139,
+    "height": 9,
+    "depth": 1
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "lona"
+   ],
+   "name_pt": "Mastro com bandeira",
+   "section_pt": "Rua",
+   "description_pt": "Mastro cromado com bandeira de duas cores"
+  },
+  {
+   "id": "service_tent",
+   "name": "Service tent",
+   "section": "Service park",
+   "description": "Tent with a tube frame, gable canvas roof, valance and a string of lights",
+   "file": "models/service_tent.glb",
+   "preview": "previews/service_tent.png",
+   "triangles": 1588,
+   "size_kb": 213,
+   "bounding_box_m": {
+    "width": 8.154,
+    "height": 4.383,
+    "depth": 9.36
+   },
+   "base_y": -0.002,
+   "materials": [
+    "metal",
+    "liso",
+    "lona",
+    "luz"
+   ],
+   "name_pt": "Tenda de serviço",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Tenda com estrutura de tubos, teto de lona em duas águas, babado e varal de lâmpadas"
+  },
+  {
+   "id": "closed_service_tent",
+   "name": "Closed tent",
+   "section": "Service park",
+   "description": "Back tent with the canvas walls closed",
+   "file": "models/closed_service_tent.glb",
+   "preview": "previews/closed_service_tent.png",
+   "triangles": 1324,
+   "size_kb": 182.1,
+   "bounding_box_m": {
+    "width": 6.754,
+    "height": 3.884,
+    "depth": 6.86
+   },
+   "base_y": -0.002,
+   "materials": [
+    "metal",
+    "liso",
+    "lona",
+    "vidro",
+    "luz"
+   ],
+   "name_pt": "Tenda fechada",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Tenda de fundo com as paredes de lona fechadas"
+  },
+  {
+   "id": "folding_gazebo",
+   "name": "Gazebo",
+   "section": "Service park",
+   "description": "Folding canvas gazebo in two colors",
+   "file": "models/folding_gazebo.glb",
+   "preview": "previews/folding_gazebo.png",
+   "triangles": 548,
+   "size_kb": 77.7,
+   "bounding_box_m": {
+    "width": 3.74,
+    "height": 3.51,
+    "depth": 3.74
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso",
+    "lona"
+   ],
+   "name_pt": "Gazebo",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Gazebo dobrável de lona em duas cores"
+  },
+  {
+   "id": "support_pickup_truck",
+   "name": "Support pickup",
+   "section": "Service park",
+   "description": "Pickup with a roll bar, roof lights, spare tire and jerry cans in the bed",
+   "file": "models/support_pickup_truck.glb",
+   "preview": "previews/support_pickup_truck.png",
+   "triangles": 2968,
+   "size_kb": 396,
+   "bounding_box_m": {
+    "width": 2.12,
+    "height": 2.12,
+    "depth": 5.3
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "xadrez",
+    "vidro",
+    "liso",
+    "pneu",
+    "liso",
+    "luz"
+   ],
+   "name_pt": "Picape de apoio",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Picape com santo-antônio, faróis de teto, estepe e galões na caçamba"
+  },
+  {
+   "id": "rally_service_truck",
+   "name": "Service truck",
+   "section": "Service park",
+   "description": "Truck with a box open on the side and a tractor unit",
+   "file": "models/rally_service_truck.glb",
+   "preview": "previews/rally_service_truck.png",
+   "triangles": 9460,
+   "size_kb": 1233.5,
+   "bounding_box_m": {
+    "width": 5.81,
+    "height": 4.54,
+    "depth": 16
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso",
+    "pneu",
+    "xadrez",
+    "chapa",
+    "vidro",
+    "luz"
+   ],
+   "name_pt": "Caminhão de serviço",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Caminhão com baú aberto de lado e cavalo mecânico"
+  },
+  {
+   "id": "team_motorhome",
+   "name": "Team motorhome",
+   "section": "Service park",
+   "description": "Motorhome with team stripes",
+   "file": "models/team_motorhome.glb",
+   "preview": "previews/team_motorhome.png",
+   "triangles": 3496,
+   "size_kb": 462.8,
+   "bounding_box_m": {
+    "width": 3.36,
+    "height": 3.692,
+    "depth": 11.436
+   },
+   "base_y": 0.013,
+   "materials": [
+    "metal",
+    "liso",
+    "vidro",
+    "xadrez",
+    "pneu",
+    "luz"
+   ],
+   "name_pt": "Motorhome da equipe",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Motorhome com faixas da equipe"
+  },
+  {
+   "id": "shipping_container",
+   "name": "Container",
+   "section": "Service park",
+   "description": "6 m cargo container",
+   "file": "models/shipping_container.glb",
+   "preview": "previews/shipping_container.png",
+   "triangles": 188,
+   "size_kb": 29.5,
+   "bounding_box_m": {
+    "width": 2.49,
+    "height": 2.62,
+    "depth": 6.07
+   },
+   "base_y": -0.01,
+   "materials": [
+    "chapa",
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Contêiner",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Contêiner de carga de 6 m"
+  },
+  {
+   "id": "floodlight_tower",
+   "name": "Floodlight tower",
+   "section": "Service park",
+   "description": "Floodlight on a tripod with the lamp lit",
+   "file": "models/floodlight_tower.glb",
+   "preview": "previews/floodlight_tower.png",
+   "triangles": 432,
+   "size_kb": 60.6,
+   "bounding_box_m": {
+    "width": 0.981,
+    "height": 3.42,
+    "depth": 0.857
+   },
+   "base_y": -0.01,
+   "materials": [
+    "liso",
+    "metal",
+    "luz"
+   ],
+   "name_pt": "Torre de holofote",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Holofote em tripé com a lâmpada acesa"
+  },
+  {
+   "id": "portable_generator",
+   "name": "Generator",
+   "section": "Service park",
+   "description": "Portable generator on wheels",
+   "file": "models/portable_generator.glb",
+   "preview": "previews/portable_generator.png",
+   "triangles": 744,
+   "size_kb": 99.5,
+   "bounding_box_m": {
+    "width": 0.835,
+    "height": 0.63,
+    "depth": 0.59
+   },
+   "base_y": 0.01,
+   "materials": [
+    "liso",
+    "metal"
+   ],
+   "name_pt": "Gerador",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Gerador portátil sobre rodas"
+  },
+  {
+   "id": "workbench",
+   "name": "Workbench",
+   "section": "Service park",
+   "description": "Workshop bench with drawers",
+   "file": "models/workbench.glb",
+   "preview": "previews/workbench.png",
+   "triangles": 932,
+   "size_kb": 126.5,
+   "bounding_box_m": {
+    "width": 2.4,
+    "height": 1.15,
+    "depth": 0.792
+   },
+   "base_y": 0,
+   "materials": [
+    "madeira",
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Bancada de trabalho",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Bancada de oficina com gavetas"
+  },
+  {
+   "id": "tool_wall_board",
+   "name": "Tool board",
+   "section": "Service park",
+   "description": "Wall board with hanging tools",
+   "file": "models/tool_wall_board.glb",
+   "preview": "previews/tool_wall_board.png",
+   "triangles": 316,
+   "size_kb": 44.7,
+   "bounding_box_m": {
+    "width": 2.4,
+    "height": 1.2,
+    "depth": 0.07
+   },
+   "base_y": -0.6,
+   "materials": [
+    "xadrez",
+    "liso"
+   ],
+   "name_pt": "Painel de ferramentas",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Painel de parede com ferramentas penduradas"
+  },
+  {
+   "id": "tool_cart",
+   "name": "Tool cart",
+   "section": "Service park",
+   "description": "Tall tool cart with drawers",
+   "file": "models/tool_cart.glb",
+   "preview": "previews/tool_cart.png",
+   "triangles": 1232,
+   "size_kb": 162.4,
+   "bounding_box_m": {
+    "width": 0.79,
+    "height": 1.132,
+    "depth": 0.53
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Carrinho de ferramentas",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Carrinho de ferramentas alto com gavetas"
+  },
+  {
+   "id": "floor_jack",
+   "name": "Floor jack",
+   "section": "Service park",
+   "description": "Hydraulic workshop jack",
+   "file": "models/floor_jack.glb",
+   "preview": "previews/floor_jack.png",
+   "triangles": 420,
+   "size_kb": 57.7,
+   "bounding_box_m": {
+    "width": 0.38,
+    "height": 0.737,
+    "depth": 1.743
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Macaco jacaré",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Macaco hidráulico de oficina"
+  },
+  {
+   "id": "fire_extinguisher",
+   "name": "Fire extinguisher",
+   "section": "Service park",
+   "description": "Fire extinguisher",
+   "file": "models/fire_extinguisher.glb",
+   "preview": "previews/fire_extinguisher.png",
+   "triangles": 208,
+   "size_kb": 28.3,
+   "bounding_box_m": {
+    "width": 0.211,
+    "height": 0.65,
+    "depth": 0.2
+   },
+   "base_y": 0,
+   "materials": [
+    "liso"
+   ],
+   "name_pt": "Extintor",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Extintor de incêndio"
+  },
+  {
+   "id": "folding_chair",
+   "name": "Folding chair",
+   "section": "Service park",
+   "description": "Folding canvas chair",
+   "file": "models/folding_chair.glb",
+   "preview": "previews/folding_chair.png",
+   "triangles": 136,
+   "size_kb": 22,
+   "bounding_box_m": {
+    "width": 0.631,
+    "height": 0.932,
+    "depth": 0.585
+   },
+   "base_y": -0.009,
+   "materials": [
+    "liso",
+    "tecido"
+   ],
+   "name_pt": "Cadeira dobrável",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Cadeira de lona dobrável"
+  },
+  {
+   "id": "folding_table",
+   "name": "Folding table",
+   "section": "Service park",
+   "description": "Light support table",
+   "file": "models/folding_table.glb",
+   "preview": "previews/folding_table.png",
+   "triangles": 376,
+   "size_kb": 52,
+   "bounding_box_m": {
+    "width": 1.2,
+    "height": 1.149,
+    "depth": 0.7
+   },
+   "base_y": -0.009,
+   "materials": [
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Mesa dobrável",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Mesa leve de apoio"
+  },
+  {
+   "id": "oil_drum",
+   "name": "Oil drum",
+   "section": "Service park",
+   "description": "200-liter metal drum",
+   "file": "models/oil_drum.glb",
+   "preview": "previews/oil_drum.png",
+   "triangles": 216,
+   "size_kb": 31.4,
+   "bounding_box_m": {
+    "width": 0.6,
+    "height": 0.905,
+    "depth": 0.6
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Tambor de óleo",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Tambor metálico de 200 litros"
+  },
+  {
+   "id": "fuel_jerry_can",
+   "name": "Fuel jerry can",
+   "section": "Service park",
+   "description": "Fuel jerry can",
+   "file": "models/fuel_jerry_can.glb",
+   "preview": "previews/fuel_jerry_can.png",
+   "triangles": 336,
+   "size_kb": 46.9,
+   "bounding_box_m": {
+    "width": 0.18,
+    "height": 0.501,
+    "depth": 0.341
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Galão de combustível",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Galão de combustível"
+  },
+  {
+   "id": "pallet_with_boxes",
+   "name": "Pallet with boxes",
+   "section": "Service park",
+   "description": "Wooden pallet with cardboard boxes",
+   "file": "models/pallet_with_boxes.glb",
+   "preview": "previews/pallet_with_boxes.png",
+   "triangles": 420,
+   "size_kb": 57.2,
+   "bounding_box_m": {
+    "width": 1.2,
+    "height": 0.56,
+    "depth": 1
+   },
+   "base_y": 0.01,
+   "materials": [
+    "madeira"
+   ],
+   "name_pt": "Pallet com caixas",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Pallet de madeira com caixas de papelão"
+  },
+  {
+   "id": "sandbag",
+   "name": "Sandbag",
+   "section": "Service park",
+   "description": "Ballast sandbag",
+   "file": "models/sandbag.glb",
+   "preview": "previews/sandbag.png",
+   "triangles": 42,
+   "size_kb": 9.2,
+   "bounding_box_m": {
+    "width": 0.395,
+    "height": 0.144,
+    "depth": 0.25
+   },
+   "base_y": -0.002,
+   "materials": [
+    "lona"
+   ],
+   "name_pt": "Saco de areia",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Saco de areia de lastro"
+  },
+  {
+   "id": "tire_stack",
+   "name": "Tire stack",
+   "section": "Service park",
+   "description": "Stack of four tires",
+   "file": "models/tire_stack.glb",
+   "preview": "previews/tire_stack.png",
+   "triangles": 744,
+   "size_kb": 101.4,
+   "bounding_box_m": {
+    "width": 0.688,
+    "height": 0.975,
+    "depth": 0.661
+   },
+   "base_y": 0,
+   "materials": [
+    "pneu",
+    "metal",
+    "liso"
+   ],
+   "name_pt": "Pilha de pneus",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Pilha de quatro pneus"
+  },
+  {
+   "id": "traffic_cone",
+   "name": "Cone",
+   "section": "Service park",
+   "description": "Traffic cone",
+   "file": "models/traffic_cone.glb",
+   "preview": "previews/traffic_cone.png",
+   "triangles": 148,
+   "size_kb": 20.5,
+   "bounding_box_m": {
+    "width": 0.36,
+    "height": 0.64,
+    "depth": 0.36
+   },
+   "base_y": 0,
+   "materials": [
+    "liso"
+   ],
+   "name_pt": "Cone",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Cone de sinalização"
+  },
+  {
+   "id": "barrier_fence",
+   "name": "Barrier fence",
+   "section": "Service park",
+   "description": "Section of barrier fence with a yellow stripe",
+   "file": "models/barrier_fence.glb",
+   "preview": "previews/barrier_fence.png",
+   "triangles": 60,
+   "size_kb": 14.8,
+   "bounding_box_m": {
+    "width": 4.043,
+    "height": 1.1,
+    "depth": 0.1
+   },
+   "base_y": 0,
+   "materials": [
+    "metal",
+    "liso",
+    "lona"
+   ],
+   "name_pt": "Cerca de grade",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Lance de cerca de grade com faixa amarela"
+  },
+  {
+   "id": "grandstand",
+   "name": "Grandstand",
+   "section": "Service park",
+   "description": "Five-step grandstand with a tube frame, wooden benches, side stairs and a team banner",
+   "file": "models/grandstand.glb",
+   "preview": "previews/grandstand.png",
+   "triangles": 1144,
+   "size_kb": 159.5,
+   "bounding_box_m": {
+    "width": 11.183,
+    "height": 3.379,
+    "depth": 4.814
+   },
+   "base_y": -0.2,
+   "materials": [
+    "madeira",
+    "metal",
+    "liso",
+    "lona",
+    "xadrez"
+   ],
+   "name_pt": "Arquibancada",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Arquibancada de cinco degraus com estrutura de tubos, bancos de madeira, escada lateral e faixa da equipe"
+  },
+  {
+   "id": "grandstand_with_spectators",
+   "name": "Grandstand with spectators",
+   "section": "Service park",
+   "description": "The same grandstand with seated spectators (simple figures of ~100 triangles merged into the mesh)",
+   "file": "models/grandstand_with_spectators.glb",
+   "preview": "previews/grandstand_with_spectators.png",
+   "triangles": 5732,
+   "size_kb": 751,
+   "bounding_box_m": {
+    "width": 11.183,
+    "height": 3.673,
+    "depth": 4.814
+   },
+   "base_y": -0.2,
+   "materials": [
+    "madeira",
+    "metal",
+    "liso",
+    "lona",
+    "xadrez"
+   ],
+   "name_pt": "Arquibancada com público",
+   "section_pt": "Parque de apoio",
+   "description_pt": "A mesma arquibancada com o público sentado (figuras simples de ~100 triângulos fundidas na malha)"
+  },
+  {
+   "id": "observation_tower",
+   "name": "Observation tower",
+   "section": "Service park",
+   "description": "Lattice wooden tower with a platform, guardrail, hip roof and stairs",
+   "file": "models/observation_tower.glb",
+   "preview": "previews/observation_tower.png",
+   "triangles": 1342,
+   "size_kb": 184.7,
+   "bounding_box_m": {
+    "width": 3.677,
+    "height": 10.125,
+    "depth": 3.968
+   },
+   "base_y": -0.125,
+   "materials": [
+    "liso",
+    "madeira",
+    "chapa",
+    "lona",
+    "metal"
+   ],
+   "name_pt": "Torre de observação",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Torre de madeira treliçada com plataforma, guarda-corpo, telhado de quatro águas e escada"
+  },
+  {
+   "id": "team_support_trailer",
+   "name": "Support trailer",
+   "section": "Service park",
+   "description": "Small team trailer with a box body, stripes, side door, tow bar and jockey wheel",
+   "file": "models/team_support_trailer.glb",
+   "preview": "previews/team_support_trailer.png",
+   "triangles": 1456,
+   "size_kb": 197.5,
+   "bounding_box_m": {
+    "width": 2.1,
+    "height": 2.7,
+    "depth": 5.45
+   },
+   "base_y": -0.03,
+   "materials": [
+    "metal",
+    "liso",
+    "pneu",
+    "vidro",
+    "luz"
+   ],
+   "name_pt": "Reboque de apoio",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Reboque pequeno de equipe com baú, faixas, porta lateral, cambão e roda de apoio"
+  },
+  {
+   "id": "tow_truck",
+   "name": "Tow truck",
+   "section": "Service park",
+   "description": "Support tow truck with a boom, cable and hook, tow fork, beacon light and tool boxes",
+   "file": "models/tow_truck.glb",
+   "preview": "previews/tow_truck.png",
+   "triangles": 3176,
+   "size_kb": 421.6,
+   "bounding_box_m": {
+    "width": 3.04,
+    "height": 3.471,
+    "depth": 9.545
+   },
+   "base_y": 0.012,
+   "materials": [
+    "metal",
+    "liso",
+    "pneu",
+    "vidro",
+    "xadrez",
+    "luz"
+   ],
+   "name_pt": "Caminhão-guincho",
+   "section_pt": "Parque de apoio",
+   "description_pt": "Caminhão-guincho de apoio com lança, cabo e gancho, garfo de reboque, giroflex e caixas de ferramentas"
+  },
+  {
+   "id": "fuel_station",
+   "name": "Fuel station",
+   "section": "Country town",
+   "description": "Unbranded fuel station: canopy with lights, two islands with four pumps, convenience store with a glass front, blank price board and a tire inflator",
+   "file": "models/fuel_station.glb",
+   "preview": "previews/fuel_station.png",
+   "triangles": 3352,
+   "size_kb": 441.6,
+   "bounding_box_m": {
+    "width": 20,
+    "height": 7.55,
+    "depth": 16
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "chapa",
+    "luz",
+    "metal",
+    "vidro"
+   ],
+   "name_pt": "Posto de combustível",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Posto sem bandeira: cobertura com luminárias, duas ilhas com quatro bombas, loja de conveniência com vitrine, totem de preços em branco e calibrador"
+  },
+  {
+   "id": "bandstand",
+   "name": "Bandstand",
+   "section": "Country town",
+   "description": "Octagonal town square bandstand on a masonry base, eight slender columns, baluster railing, steps, eight-sided roof with a lantern and a hanging lamp",
+   "file": "models/bandstand.glb",
+   "preview": "previews/bandstand.png",
+   "triangles": 2140,
+   "size_kb": 291.1,
+   "bounding_box_m": {
+    "width": 8.777,
+    "height": 8.311,
+    "depth": 9.494
+   },
+   "base_y": 0,
+   "materials": [
+    "xadrez",
+    "liso",
+    "madeira",
+    "chapa",
+    "metal",
+    "luz",
+    "pedra"
+   ],
+   "name_pt": "Coreto",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Coreto octogonal de praça sobre base de alvenaria, oito colunas, guarda-corpo de balaústres, escada, telhado de oito águas com lanternim e luminária"
+  },
+  {
+   "id": "main_church",
+   "name": "Main church",
+   "section": "Country town",
+   "description": "Whitewashed church with two towers, ochre corners, belfries, spires and crosses, pediment, arched door, round window, tall windows and front steps",
+   "file": "models/main_church.glb",
+   "preview": "previews/main_church.png",
+   "triangles": 2930,
+   "size_kb": 392.3,
+   "bounding_box_m": {
+    "width": 18,
+    "height": 20.65,
+    "depth": 22.375
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "chapa",
+    "madeira",
+    "vidro",
+    "metal",
+    "pedra"
+   ],
+   "name_pt": "Igreja matriz",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Igreja caiada de duas torres com cunhais ocre, sineiras, coruchéus e cruzes, frontão, porta em arco, óculo, janelas altas e escadaria"
+  },
+  {
+   "id": "town_square_fountain",
+   "name": "Square fountain",
+   "section": "Country town",
+   "description": "Round two-tier fountain on a pedestal, with the water falling from the rims into the basin",
+   "file": "models/town_square_fountain.glb",
+   "preview": "previews/town_square_fountain.png",
+   "triangles": 1024,
+   "size_kb": 140.3,
+   "bounding_box_m": {
+    "width": 6.9,
+    "height": 4.8,
+    "depth": 6.9
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "lona",
+    "pedra"
+   ],
+   "name_pt": "Chafariz de praça",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Chafariz redondo de duas taças sobre pedestal, com a água caindo das bordas para o tanque"
+  },
+  {
+   "id": "speed_bump",
+   "name": "Speed bump",
+   "section": "Country town",
+   "description": "10 m of an 8 m road with a 3.7 m speed bump painted in yellow and black stripes and a diamond warning sign for each direction",
+   "file": "models/speed_bump.glb",
+   "preview": "previews/speed_bump.png",
+   "triangles": 764,
+   "size_kb": 102,
+   "bounding_box_m": {
+    "width": 10.36,
+    "height": 2.88,
+    "depth": 10
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal"
+   ],
+   "name_pt": "Lombada",
+   "section_pt": "Cidade do interior",
+   "description_pt": "10 m de pista de 8 m com a lombada de 3,7 m pintada em faixas amarelas e pretas e uma placa de advertência em losango para cada sentido"
+  },
+  {
+   "id": "cup_shaped_water_tower",
+   "name": "Cup-shaped water tower",
+   "section": "Country town",
+   "description": "24 m elevated concrete reservoir: shaft with a ladder and a pipe, cup with a blue band, roof with a vent and a guardrail",
+   "file": "models/cup_shaped_water_tower.glb",
+   "preview": "previews/cup_shaped_water_tower.png",
+   "triangles": 1092,
+   "size_kb": 144.4,
+   "bounding_box_m": {
+    "width": 8.6,
+    "height": 24.1,
+    "depth": 8.6
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal"
+   ],
+   "name_pt": "Caixa-d'água em taça",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Reservatório elevado de concreto de 24 m: fuste com escada de marinheiro e tubulação, taça com faixa azul, tampa com respiro e guarda-corpo"
+  },
+  {
+   "id": "cell_tower",
+   "name": "Cell tower",
+   "section": "Country town",
+   "description": "32 m three-legged lattice tower in red and white bands, three antenna sectors, two dishes, lightning rod, aviation light, equipment cabinet and a chain-link fence",
+   "file": "models/cell_tower.glb",
+   "preview": "previews/cell_tower.png",
+   "triangles": 2432,
+   "size_kb": 320.8,
+   "bounding_box_m": {
+    "width": 7,
+    "height": 32.2,
+    "depth": 7
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal",
+    "xadrez",
+    "luz"
+   ],
+   "name_pt": "Torre de telefonia",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Torre treliçada de três pernas de 32 m em faixas vermelhas e brancas, três setores de antenas, duas parabólicas, para-raios, luz de balizamento, abrigo de equipamentos e alambrado"
+  },
+  {
+   "id": "roundabout_island",
+   "name": "Roundabout island",
+   "section": "Country town",
+   "description": "12 m roundabout island with a painted curb, grass, a ring of flowers, bushes, a palm tree and a keep-right sign",
+   "file": "models/roundabout_island.glb",
+   "preview": "previews/roundabout_island.png",
+   "triangles": 1104,
+   "size_kb": 145.9,
+   "bounding_box_m": {
+    "width": 12.45,
+    "height": 8.222,
+    "depth": 12.45
+   },
+   "base_y": 0,
+   "materials": [
+    "liso",
+    "metal"
+   ],
+   "name_pt": "Rotatória com canteiro",
+   "section_pt": "Cidade do interior",
+   "description_pt": "Ilha de rotatória de 12 m com meio-fio pintado, grama, anel de flores, arbustos, palmeira e placa de sentido obrigatório"
+  }
+ ]
+}
